@@ -1,0 +1,17 @@
+name = "service-with-delay"
+version = "0.1.0"
+defaultTargets = ["ServiceWithDelay"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+# The human-checked files: `OSD.lean` (the main theorems), `Model/` (the
+# definitions they use) and the algorithms under `Algorithms/` (e.g. `Algorithms/ReluctantSweeper.lean`,
+# the algorithm of the upper bound). The proofs live under `Proofs/`, by metric space
+# (`Proofs/Line/{Shared,Upper,Lower}`).
+[[lean_lib]]
+name = "ServiceWithDelay"
+roots = ["OSD"]
+globs = ["OSD", "Model.+", "Algorithms.+", "Proofs.+"]

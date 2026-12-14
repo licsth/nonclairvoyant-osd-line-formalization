@@ -1,0 +1,14 @@
+.lake
+.DS_Store
+
+# LaTeX build files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.pdf
+
+# Claude Code session files
+.claude/scheduled_tasks.lock
